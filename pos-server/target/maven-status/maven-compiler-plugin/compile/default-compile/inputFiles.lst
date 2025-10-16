@@ -1,0 +1,5 @@
+/Users/user/POS-terminal/pos-server/src/main/java/com/pos/server/ProcessingServer.java
+/Users/user/POS-terminal/pos-server/src/main/java/com/pos/server/database/TransactionRepository.java
+/Users/user/POS-terminal/pos-server/src/main/java/com/pos/server/network/ServerHandler.java
+/Users/user/POS-terminal/pos-server/src/main/java/com/pos/server/service/TransactionProcessor.java
+/Users/user/POS-terminal/pos-server/src/main/java/com/pos/server/web/WebServer.java
